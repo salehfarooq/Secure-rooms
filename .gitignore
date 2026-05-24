@@ -1,0 +1,8 @@
+bin/
+build/
+data/
+certs/*.crt
+certs/*.key
+*.o
+*.dSYM/
+.DS_Store
